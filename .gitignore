@@ -1,0 +1,5 @@
+# Dataset is private: contact the owner for access
+/data/
+
+__pycache__/
+*.pyc
