@@ -255,7 +255,7 @@ A verdict is an estimate, not proof that an account is fake.
 **Papers:**
 
 1. A. Negi, B. Sharma and S. Kumar, "Evaluating Machine Learning Strategies For The Detection Of Fake Profiles: A Survey," EmergIN 2025, IEEE. [IEEE Xplore](https://ieeexplore.ieee.org/document/11450680)
-2. A. Negi, B. Sharma and S. Kumar, "A Hybrid SVM-BiLSTM Approach for Detecting Fake Profiles on Instagram and Facebook," ICRAME 2026. Accepted and presented.
+2. A. Negi, B. Sharma and S. Kumar, "A Hybrid SVM-BiLSTM Approach for Detecting Fake Profiles on Instagram and Facebook," ICRAME 2026. Accepted and presented. https://www.routledge.com/Recent-Advances-in-Multidisciplinary-Engineering/Yadav-Shivam-Bhasker/p/book/9781041462071
 
 ## Authors
 
